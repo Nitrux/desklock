@@ -15,7 +15,7 @@ SRC_DIR="$(pwd)"
 
 BUILD_WORK_DIR="$(mktemp -d)"
 
-cp -r "$SRC_DIR"/* "$BUILD_WORK_DIR/"
+cp -R "$SRC_DIR"/* "$BUILD_WORK_DIR/"
 
 cd "$BUILD_WORK_DIR"
 
