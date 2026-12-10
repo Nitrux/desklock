@@ -192,15 +192,15 @@ int main(int argc, char *argv[])
         }
 
         QString timeFormat = config.value(
-            QStringLiteral("Clock/TimeFormat"), QStringLiteral("hh:mm")).toString();
-        if (timeFormat.isEmpty()) {
-            timeFormat = QStringLiteral("hh:mm");
-        }
+            QStringLiteral("Clock/TimeFormat")).toString().trimmed();
         QString dateFormat = config.value(
-            QStringLiteral("Clock/DateFormat"),
-            QStringLiteral("dddd, dd MMMM yyyy")).toString();
-        if (dateFormat.isEmpty()) {
-            dateFormat = QStringLiteral("dddd, dd MMMM yyyy");
+            QStringLiteral("Clock/DateFormat")).toString().trimmed();
+        // Treat the old packaged defaults as locale defaults for existing configs.
+        if (timeFormat == QStringLiteral("hh:mm")) {
+            timeFormat.clear();
+        }
+        if (dateFormat == QStringLiteral("dddd, dd MMMM yyyy")) {
+            dateFormat.clear();
         }
 
         const bool showBattery =

@@ -5,7 +5,7 @@
         <message>
             <source>Authentication failed</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8ac22b52b1324a18dd84d82f6282220f468640eb7e6fa29a7ba0a43e45f8342d", "contextual:6d532c76e3ab74d7d6aff871c96ecb9cdf08c27643e29dd4369ad187a29da5dd"]]</translatorcomment>
+TolkTolk records: [["8ac22b52b1324a18dd84d82f6282220f468640eb7e6fa29a7ba0a43e45f8342d", "contextual:e197bcfba722eca78c8700a3c1da4e237ea80ff784cc3769321bfaec64897382"]]</translatorcomment>
             <translation>Authentifizierung fehlgeschlagen</translation>
         </message>
     </context>
@@ -14,68 +14,68 @@ TolkTolk records: [["8ac22b52b1324a18dd84d82f6282220f468640eb7e6fa29a7ba0a43e45f
         <message>
             <source>Desklock requires a Wayland session</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b239639c19cae5e9fa1f1d91e486eab2e4771dddbf654b43b9e5290d839beb01", "contextual:1cc7cb36a2986979b6800d5353194530f5866703f649b17e8c6d71ebea884b4f"]]</translatorcomment>
-            <translation>Desklock benötigt eine Wayland-Sitzung</translation>
+TolkTolk records: [["179517bc11da31fff264251323f327187bcd313913afc8b14d477f04c1c21521", "contextual:eddddf5e8690b5ec14a9cd70a8b3dfdb5f71a481688ceb227c0e690ee998aaa6"]]</translatorcomment>
+            <translation>Desklock benötigt eine Wayland-Sitzung.</translation>
         </message>
         <message>
             <source>Unable to access Qt Wayland integration</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8bcb284eb6760b5db1795b74118309d35af035ea8ec37e72436e7559be9ca7a7", "contextual:bc3ff1d7f42c70e7b8bc421b5e4e827140357bfed46e4cf14dc83282480c4487"]]</translatorcomment>
-            <translation>Es ist nicht möglich, die Qt Wayland-Integration zu nutzen</translation>
+TolkTolk records: [["8fed9a0c54e9eb73864ea8d5e9ca62d1cdc496e657bf9604735fefd724b7c556", "contextual:9796da556c17dba66b4bfca3c16da0e90d77357cfd9f5ba736fa31232228aa17"]]</translatorcomment>
+            <translation>Es ist nicht möglich, die Qt Wayland-Integration zu nutzen.</translation>
         </message>
         <message>
             <source>Unable to access the Wayland display</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["efe3c589e9ce3caf3ade1ef4b66ec68209ebf7d463276d4454dd76f14d17d742", "contextual:0583084c427d6ca22638fc0860a4c68e4afcd06342bd9a6124435f21dac1cea9"]]</translatorcomment>
-            <translation>Es ist nicht möglich, auf die Wayland-Anzeige zuzugreifen</translation>
+TolkTolk records: [["ac21293f00682c8509a56009f7692a95179016d8bf0e2be918dacc10f8bb533b", "contextual:36444a4b95e5161e9a4ec3b5d3a3e96b046cd87d7ea6c94df89430abfdf4f2e3"]]</translatorcomment>
+            <translation>Es ist nicht möglich, auf den Wayland-Display zuzugreifen.</translation>
         </message>
         <message>
             <source>The compositor does not support ext-session-lock-v1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3d65f11a42898776a78f81fc22af0cefc120224a5526160fd1552f75eb7d9d24", "contextual:27b0f2aa164c379d5edef16c80af8ad02d39da1147598696d10c50a3ce16f432"]]</translatorcomment>
-            <translation>Der Kompositor unterstützt ext-session-lock-v1 nicht</translation>
+TolkTolk records: [["714f107981e0bfb4d7efcaa08fb0577e115771537bd3b6e6990635df541c5063", "contextual:6af0583add0d6a3ac70dcba296959261996e3f480f333a94ff9218051e1d6c69"]]</translatorcomment>
+            <translation>Der Kompositor unterstützt ext-session-lock-v1 nicht.</translation>
         </message>
         <message>
             <source>Unable to allocate the session lock object</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8cebcf5b8153da9c8b2ad839daf1cd52e39f6c162b33c1d9c7dd6cde09a69adf", "contextual:82d55a1724386779d852bd77ca33dc46316dc8db12073eaf09c73b64052630af"]]</translatorcomment>
-            <translation>Es ist nicht möglich, das Sitzungssperrenobjekt zu allozieren</translation>
+TolkTolk records: [["d301866af5d126d7e40af69592d4eebe73ff4e6c97c5ef2541b9ddce192c1643", "contextual:00437506be8cbb030804c2a5e189b6ba5c492270309b87cbab2ae49bad16c39d"]]</translatorcomment>
+            <translation>Es ist nicht möglich, das Sitzungssperrenobjekt zu allozieren.</translation>
         </message>
         <message>
             <source>The Wayland connection failed while requesting the session lock</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ba6cd01d9ac84145876dbc9a848300af65389318f2d9d7dd3bf0e31db513e528", "contextual:944774f093ec3948db57267ce30034eb4761893a0939044151694d2eeb9c21e7"]]</translatorcomment>
-            <translation>Die Wayland-Verbindung fehlgeschlagen bei der Anfrage nach dem Sitzungssperrenobjekt</translation>
+TolkTolk records: [["dde04a5b86b4a81bfe98081b563a7155bc72942f5efd3d65924b9fe2794930b4", "contextual:b80167a9bc3fb97511478c9cd344bead3d0c72bc41f21685f644efc256cddb9f"]]</translatorcomment>
+            <translation>Die Verbindung zu Wayland ist beim Anfordern der Sitzungssperre fehlgeschlagen.</translation>
         </message>
         <message>
             <source>Lock windows must be attached before becoming visible</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c3bc4644851f569a23706516fd4fb88f229a73220f119ecf9db80ade77ae9ad8", "contextual:b6fba859db3f25bb024b842b69bd43a673e357b2a526e72fc8809c3e3b0bb173"]]</translatorcomment>
-            <translation>Sperrenfenster müssen angehängt werden, bevor sie sichtbar werden</translation>
+TolkTolk records: [["aeb623c565f14c5d7fd42a112bacfcab1415864fbcd0d125ee3de966dfc49bc3", "contextual:1c1b1cce979c26e906056fd179ce19685775ed8e6b8f1d5362a4f8b0ce33a38a"]]</translatorcomment>
+            <translation>Fenster der Bildschirmsperre müssen angebunden werden, bevor sie sichtbar werden.</translation>
         </message>
         <message>
             <source>Lock windows must not acquire a native Wayland surface before attachment</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2c39a4c0d3ce9f74aae35a0177d9f46cd714eb394697735196a03a8f461cf8a5", "contextual:52d19a1480e36276b0dd465994342fa547fb420d296dd0dbdc014f4cc321eaee"]]</translatorcomment>
-            <translation>Sperrenfenster dürfen keine native Wayland-Anzeige vor dem Anhängen erwerben</translation>
+TolkTolk records: [["87f54b38fd3e4212cad89fbfc5a9dcebc40aa23c02be35286c2787618a88ab23", "contextual:2e6fdc3cdbbb0da4ee228123d016bb38c6aadeefd3ff9d65049f78864a4c597d"]]</translatorcomment>
+            <translation>Fenster der Bildschirmsperre dürfen vor dem Anbinden keine native Wayland-Oberfläche erhalten.</translation>
         </message>
         <message>
             <source>Unable to access the Qt Wayland window</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f2ff876a63b29b909e589707f53546940139ad5c7b8c2626b10653e020806bc6", "contextual:08913d9317b73bafd604f5ecae5da002b387947dc151ea8b64968b81324939ba"]]</translatorcomment>
-            <translation>Kein Zugriff auf das Qt Wayland-Fenster möglich</translation>
+TolkTolk records: [["2b238dfe91fb79fcb99ad2a414a3a1c60fc030829a73ebc499d8e18753bcde40", "contextual:c640e85e0e84cc0bbc30144ace97238fefdef4b16e22a3118f9c0c9268942742"]]</translatorcomment>
+            <translation>Es ist nicht möglich, auf das Qt Wayland-Fenster zuzugreifen.</translation>
         </message>
         <message>
             <source>Unable to initialize the session-lock shell integration</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["60386470a00add6a8290043fd5663c1ede246534c0729451e3ce14c889ccd82d", "contextual:f733e7e5ba1c0130d8b746473c426272df09eaffaa791539d14bc43bbb552243"]]</translatorcomment>
-            <translation>Die Integration der Sitzungssperre-Schalen kann nicht initialisiert werden</translation>
+TolkTolk records: [["02c4dc133fd66aee58a92a345e33b6dfbe1b29d0d44ef1e0324db1a54fd66514", "contextual:090849228d20d6ce2b900033867ef157c3495093568b4999a9c78823f55478e8"]]</translatorcomment>
+            <translation>Es ist nicht möglich, die Shell-Integration für die Sitzungsverriegelung zu initialisieren.</translation>
         </message>
         <message>
             <source>Unable to assign the session-lock role for %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f9d99cb285051019c09c5f3be39c3e1c883e2cac8d77dc5dfc778728e1dd46d8", "contextual:9a8fb9d3e1e71400b1c904841388780ae8fa1eca36a7619352c228842472d2e8"]]</translatorcomment>
-            <translation>Es ist nicht möglich, der Ausgabe %1 die Rolle der Sitzungssperre zuzuweisen</translation>
+TolkTolk records: [["5d650be5d249b5befb950f5cf00eaa45ad97a74e666f5e7f2854be0362eebdd1", "contextual:562d11ad368fe976c11e9b84241e7e9b54beb85f29a6f190300d2ce8adcefc41"]]</translatorcomment>
+            <translation>Dem Bildschirm %1 kann die Sitzungssperrenrolle nicht zugewiesen werden.</translation>
         </message>
     </context>
     <context>
@@ -83,7 +83,7 @@ TolkTolk records: [["f9d99cb285051019c09c5f3be39c3e1c883e2cac8d77dc5dfc778728e1d
         <message>
             <source>%1% (%2)</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d8683ed022f2b298e4f24406dc6a037e08b8868c1767f352b823fd5208b470db", "contextual:c576df8a5065b8a9b64d00e8beeb0b8738356ecf385b5cc894b614854fa8a20c"]]</translatorcomment>
+TolkTolk records: [["d8683ed022f2b298e4f24406dc6a037e08b8868c1767f352b823fd5208b470db", "contextual:66fd90281170df42e9c02ad1e892515ec1057323a87afd6391e4d1937ba87fc7"]]</translatorcomment>
             <translation>%1% (%2)</translation>
         </message>
     </context>
@@ -92,14 +92,14 @@ TolkTolk records: [["d8683ed022f2b298e4f24406dc6a037e08b8868c1767f352b823fd5208b
         <message>
             <source>CPU %1%  |  RAM %2%  |  Offline</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e3c089ee0bc6fe6150506406ef9b3aad1e4cd5f79356796e924014a882e7473a", "contextual:967f462ab89300dab3f5ffa8196ba59a0ada8c6110253603cc914bcf9c1336bd"]]</translatorcomment>
+TolkTolk records: [["e3c089ee0bc6fe6150506406ef9b3aad1e4cd5f79356796e924014a882e7473a", "contextual:b795ef185d57790739d0a09aedb50bca12cc103158c48f23808d5875b8b36874"]]</translatorcomment>
             <translation>CPU %1%  |  RAM %2%  |  Offline</translation>
         </message>
         <message>
             <source>CPU %1%  |  RAM %2%  |  %3: ↓ %4  |  ↑ %5</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["56cb40edd9da9c5e90ba67f1c557e06ef3ad7b6bd8fa244dbcd04bca6ffea94d", "contextual:d70566dd64253426174bad1b2efc26a4aab519fca1908b3059dac15ed140f44a"]]</translatorcomment>
-            <translation>CPU %1%  |  RAM %2%  |  %3: ↓ %4  |  ↑ %5</translation>
+TolkTolk records: [["138b14e099e2dfc35e134295e9000ffc814bb957bdd4af1011fc1e3a855c8e4d", "contextual:21c8ad18df66ec8d4689328a371e69889a7c6daa6af6f36d66e02a3448b1bdef"]]</translatorcomment>
+            <translation>CPU %1% | RAM %2% | %3: ↓ %4 | ↑ %5</translation>
         </message>
     </context>
     <context>
@@ -107,181 +107,181 @@ TolkTolk records: [["56cb40edd9da9c5e90ba67f1c557e06ef3ad7b6bd8fa244dbcd04bca6ff
         <message>
             <source>Place your finger on the sensor</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["171460ddb0be7391ce7c79f2df7431be39b0bcc4c6e2a79dd032871b1d30ae0d", "contextual:efd9da55c9cdeeba5d38f0981e50b92839dad0f1c26c5c85a11fe49c852bde75"]]</translatorcomment>
-            <translation>Führen Sie Ihren Finger über den Sensor.</translation>
+TolkTolk records: [["935117999694d1cf5f7bfb7df2a43cc7f002467e6d82c0374e05d97413eec610", "contextual:040fb7e4fd36940f0de19624e8f1080d22f3ca90c0d90e98e8f13b2e12ecc8d1"]]</translatorcomment>
+            <translation>Legen Sie Ihren Finger auf den Sensor</translation>
         </message>
         <message>
             <source>Mock PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a61648cabf3a9efa8e95341fdee85dd894e723f5f96581f155d87d3b1618723c", "contextual:98623d8749af8f04e3e68103cb052f472ff8d9bd9eb5be97f1565136f9876015"]]</translatorcomment>
-            <translation>Eingeben Sie eine falsche PIN-Nummer.</translation>
+TolkTolk records: [["7039a0efe25b95da09dadf5adec0ac0ed6db5514bb6d3124ec0e88c46f70dbfc", "contextual:4bcfd6499eec4c0856b744b31132bb151b624c57f631823e11c0c24668102a6f"]]</translatorcomment>
+            <translation>Test-PIN</translation>
         </message>
         <message>
             <source>Mock password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["02089c421d5cc8cd937a1f7f77391a25ff0d493fab3672346d7a6107853d5e92", "contextual:98623d8749af8f04e3e68103cb052f472ff8d9bd9eb5be97f1565136f9876015"]]</translatorcomment>
-            <translation>Eingeben Sie eine falsche Passwort.</translation>
+TolkTolk records: [["6ff4c688d949514143466a985e0d7a636af49d64c64655f227e6d2f14a84ac06", "contextual:4bcfd6499eec4c0856b744b31132bb151b624c57f631823e11c0c24668102a6f"]]</translatorcomment>
+            <translation>Testpasswort</translation>
         </message>
         <message>
             <source>Incorrect mock password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["136705a060ed37ed63a59b9131aa1fba9472c4c2f2a2e52833a98da6ee810f49", "contextual:878e4d1265c60a6a02723e9d6c4eed9ec266bc556ae197025800917e2dac014c"]]</translatorcomment>
-            <translation>Die eingegebene falsche Passwort-Nummer ist incorrect.</translation>
+TolkTolk records: [["b068a0d89ee7c350b1cdb6e3492a419282cd551d35e857de2b49fae1c3770ee7", "contextual:474f8ebe99e5159d37c7a7bb278164018c79ebca880ccef71cd7f48680850d4e"]]</translatorcomment>
+            <translation>Falsches Testpasswort</translation>
         </message>
         <message>
             <source>Desklock Preview</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["91aea0d80e1b099030224cc29f23fe5473ca92607131539d0dd8d2edc3e12f39", "contextual:42ae65dd1fa5d5ba75e231bbad897078b7269a122264a42e8e4ec14867f63af7"]]</translatorcomment>
-            <translation>Vorschau auf Desklock</translation>
+TolkTolk records: [["cf82f8c297c00e98f96fed9cd95e935a16bd8065dbaa99ae98be6f3fc20890f3", "contextual:eacda68004216ca26edc4364f7593814b6563a92b521bd13c5a7f18a8dc0f2bf"]]</translatorcomment>
+            <translation>Desklock-Vorschau</translation>
         </message>
         <message>
             <source>Unlocking</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["39f977834e8891b7c7262584824c6f18a81ec5f3647b67806f6b411edfd36f85", "contextual:f9dd0dc02e19a157a5ec7a1ea87de6e319448d952635fe1c3d55da3932d91af2"]]</translatorcomment>
+TolkTolk records: [["39f977834e8891b7c7262584824c6f18a81ec5f3647b67806f6b411edfd36f85", "contextual:715b65d008ffe194eb258aa6ba2d7d3e6da5ccc5634aefe57b5862ee923dcdb5"]]</translatorcomment>
             <translation>Entsperrung</translation>
         </message>
         <message>
             <source>Verifying Credentials</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8fb6ac6e7bcc435890db0b565f42d4ed4f762499cd443cf0151aa520042a7723", "contextual:f9dd0dc02e19a157a5ec7a1ea87de6e319448d952635fe1c3d55da3932d91af2"]]</translatorcomment>
-            <translation>Überprüfung Ihrer Anmeldedaten</translation>
+TolkTolk records: [["8ae24220ea0cf1ccf27a07c144e48cca2500f95ee48860a1a648ab5895bb4742", "contextual:715b65d008ffe194eb258aa6ba2d7d3e6da5ccc5634aefe57b5862ee923dcdb5"]]</translatorcomment>
+            <translation>Anmeldedaten werden überprüft</translation>
         </message>
         <message>
             <source>Returning to your session.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["64d77de0642ce00e5b4061496ce117dc538a698d8f8218f49a5550b83c8ac54f", "contextual:913964c373a40da5d2e542b307154efa16b8b72d01144d39c58d85703f71305b"]]</translatorcomment>
-            <translation>Zurück zu Ihrer Sitzung</translation>
+TolkTolk records: [["8bf8b012f3b19aee221289c2235cd6d14964ebaa167eb21e547210b20f71d045", "contextual:63c505125fa65aba9dff4633d7bd0680e0f7cab1ea966655a85c2ab0f4896782"]]</translatorcomment>
+            <translation>Zurück zu Ihrer Sitzung.</translation>
         </message>
         <message>
             <source>Checking your sign-in details.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a8bcd054fe09ad78e19b85f94a0d793291f6542a387a4aff97182f746b0aa09d", "contextual:803ff43287f6897eaf3a7d62d86c35fef99262512e5005f7d498af94fa5574c3"]]</translatorcomment>
-            <translation>Überprüfen Sie Ihre Anmeldedaten.</translation>
+TolkTolk records: [["a8bcd054fe09ad78e19b85f94a0d793291f6542a387a4aff97182f746b0aa09d", "contextual:87c9404ce5bd6df34812c6dc18338ff6bdb075c4c193e6f351500b5f1ea70332"]]</translatorcomment>
+            <translation>Ihre Anmeldedaten werden überprüft.</translation>
         </message>
         <message>
             <source>Unlock as %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["56ca7d58d3960e9a22466b9ade5f2cc9f62f74cd852ef5a88e9e0fd0e9252c37", "contextual:158ded364dfe9d0deaa819585be395df62a5a29684e11909942aa9f147b84393"]]</translatorcomment>
-            <translation>Entsperren Sie sich als %1</translation>
+TolkTolk records: [["16a487b0fe97fdb3d988a6e836b59e436f694e6731fa3b847ae33772af01fa12", "contextual:23b231db194f96a30078f6510aba1193f664aa7dfd6d02dea633050e0b884822"]]</translatorcomment>
+            <translation>Entsperren als %1</translation>
         </message>
         <message>
             <source>Fingerprint did not match.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5516cef30390ccb86a947de32c5ec04e6098f2a747b0782ebd716fedd3e053e8", "contextual:d279374e8b4e65cd5f07ac0f8a680e9049d1c2e26ead5985990a3fad32c90d05"]]</translatorcomment>
-            <translation>Fingerabdruck stimmt nicht überein.</translation>
+TolkTolk records: [["eea4d1ac7df662fc8e51c058fa6166aa234bc310b953da9220f2e37745d7f029", "contextual:183eba5b9f3d26a25cd096c6c5f650a4e6380a7f2c074d4a562abbb7eec2ea64"]]</translatorcomment>
+            <translation>Fingerabdruck passte nicht überein.</translation>
         </message>
         <message>
             <source>Place your finger on the sensor.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f697fe97e3864eea475d93995807d5be120854ca4a8e627e2e091ef5200bad8b", "contextual:d2bfa53c688e2b85064084224f20f63d99793520c0badb41df6003c2e487c356"]]</translatorcomment>
+TolkTolk records: [["f697fe97e3864eea475d93995807d5be120854ca4a8e627e2e091ef5200bad8b", "contextual:6de7cf2f965bfe4dbf278c9c3a0640077fb59ac3bcc4e80ee6cb7b9ecabccb7a"]]</translatorcomment>
             <translation>Legen Sie Ihren Finger auf den Sensor.</translation>
         </message>
         <message>
             <source>Enter your credentials to continue.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5461bc756660a7366b95fceb07b4a7a401c615673f365472a8f7fd341ad87552", "contextual:eb2080dd38d100bebae7971f4b3706c9053f37035d9a46043df0ec9e8ea67996"]]</translatorcomment>
+TolkTolk records: [["5461bc756660a7366b95fceb07b4a7a401c615673f365472a8f7fd341ad87552", "contextual:9238096efe937f859d398acfd9021c9ebc13c3adb69829910b5d3d3a3716d8f0"]]</translatorcomment>
             <translation>Geben Sie Ihre Anmeldedaten ein, um fortzufahren.</translation>
         </message>
         <message>
             <source>Enter password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b09e969319ec5062ddae02be338af099c49ce7777a9686e777a5d55e399d6b70", "contextual:4b0e6d42d70daf6c384bb4593e6eb4f6204ad83efdfe22e0353fa242c378f87e"]]</translatorcomment>
+TolkTolk records: [["b09e969319ec5062ddae02be338af099c49ce7777a9686e777a5d55e399d6b70", "contextual:e67b87ac04594ac8cfb02cbdd85a142e52d19d534791918b187af1299529b674"]]</translatorcomment>
             <translation>Geben Sie Ihr Passwort ein</translation>
         </message>
         <message>
             <source>Submit PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3fcf92a0c09a175404e90a8eb35b42dda2a5a36c8da9d56085f3092e81c6f09c", "contextual:7c6a08f6d99699b17d5fec43c32b33800bb21c400fe26a49017db5cfb8ad743b"]]</translatorcomment>
-            <translation>Senden Sie den PIN-Code</translation>
+TolkTolk records: [["7649860280e4da0eb55dafecbea85b46c7706afb3488dca63b3b563f258d2a7f", "contextual:4643e1a1f134238e75900a067dc9cee3ad43b8a7f30a98b75353b9933ded319c"]]</translatorcomment>
+            <translation>PIN eingeben</translation>
         </message>
         <message>
             <source>Delete digit</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d506f2dc6a69e4b7bc8a32ea26c95eb46bcfd236d0bbed1363c87782131712c3", "contextual:aac37c3b9f189e75cb0e4442bb793743ac2cca33cb3b5a46831aad5c34aa54bb"]]</translatorcomment>
-            <translation>Löschen Sie eine Ziffer</translation>
+TolkTolk records: [["42d4a2d27697cdd87713ae34b87e4fc8ba60d9411eced2c2bd0ea0e818752ffc", "contextual:b6a4d47f5b434fdd4241fd48738f47a69736f2c0a17f860f9794492fc0458f01"]]</translatorcomment>
+            <translation>Lösch Ziffer</translation>
         </message>
         <message>
             <source>Authentication Failed (%1)</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ff0f6827b612b701ca261667ae643995d2b4f0a1b41866d74e1039512ddffbd5", "contextual:11bb24c39bd040020df75245961e1689f8a411eb0bd57c7fa25c3761b0c2dd82"]]</translatorcomment>
-            <translation>Authentifizierung fehlgeschlagen (%1)</translation>
+TolkTolk records: [["df5ea2b5865bbcb5c7a5a130f7102be2c4e393dcb4e89b9bf0fa9ae8663ce05f", "contextual:487a218855337ea96b4a84c6068c3fa70490492525f4d35c1dcbcbe6883c5d04"]]</translatorcomment>
+            <translation>Authentifizierung fehlgeschlagen (%1).</translation>
         </message>
         <message>
             <source>Authentication Failed</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8ac22b52b1324a18dd84d82f6282220f468640eb7e6fa29a7ba0a43e45f8342d", "contextual:9c2a298b2b3fc8307438643a042de49fe8ac8ff289dc341e8dec5307684c026b"]]</translatorcomment>
+TolkTolk records: [["8ac22b52b1324a18dd84d82f6282220f468640eb7e6fa29a7ba0a43e45f8342d", "contextual:b6a68ccab3adbb6ac782703ea3b07cad87c40e4437b71f45a88e4c5ab1a7facc"]]</translatorcomment>
             <translation>Authentifizierung fehlgeschlagen</translation>
         </message>
         <message>
             <source>%1. Try again or cancel to return to the lock screen.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7a9b47d96a16e169488c9c6697fdbbbf7a74b5ff8465da620d0c9426be3e2a17", "contextual:0485d4896305b1efa14b4ff8e66553b64993768d38d843968144683b7e478064"]]</translatorcomment>
-            <translation>%1. Versuchen Sie es erneut oder cancelen Sie, um zur Sperrbildschirmseite zurückzukehren.</translation>
+TolkTolk records: [["763d1f8a0400b76bfbfb1487a8af0eeaba4f0f8139c996e8205fdcbe5e47b0e5", "contextual:265373c27f26e1909eef271dd891c7cf3831b73e2667158ad0f4684ac2404a8e"]]</translatorcomment>
+            <translation>%1. Versuchen Sie es noch einmal oder brechen Sie ab, um zum Sperrbildschirm zurückzukehren.</translation>
         </message>
         <message>
             <source>Try Again</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8a8ee5f5040fb7f3f132f9f7e6a3301c1be351913a4576a173a0a7a10cdeb67d", "contextual:46065b0f71da898fc5590d3a1e5bc81d2b982d80cd7928bb45f39aeb047f509b"]]</translatorcomment>
-            <translation>Versuchen Sie es erneut</translation>
+TolkTolk records: [["903b03910b4ef586c86f6767acac5992508e47a1c7e05d266a231544f5fdf206", "contextual:aa5c90a465dcb8377ca10c54367ac3c5350017669e97e4e9c83f23e74fc6ec81"]]</translatorcomment>
+            <translation>Versuchen Sie es noch einmal</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ded7326f5255222f2577575d26fbc0e3c3d0cb29511095b1bb22035c13105653", "contextual:bf06fec1c4736aa60b57449c05dcabfd0bd3ea2582c4b4e9787ed32b6f330401"]]</translatorcomment>
-            <translation>Cancelen</translation>
+TolkTolk records: [["81a5f66b729680fe1ace31e8473fa64b9198cf5cb730edfa9cdf730cc8789c31", "contextual:8c02c0a40bb8569b1ccd7b0fb66dd4946a2adc3ea9d3670f76ac4a48087d16df"]]</translatorcomment>
+            <translation>Abbrechen</translation>
         </message>
         <message>
             <source>Unknown track</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2b4d86440468dbcf0fdcbd71ce4fbcc4eea6015ed2c646a6d557d71ddaad26c8", "contextual:7c3e3435cb0ec52d8d0e38be71bfaf807b876fa35fc86fea9236940da53d7b28"]]</translatorcomment>
+TolkTolk records: [["2b4d86440468dbcf0fdcbd71ce4fbcc4eea6015ed2c646a6d557d71ddaad26c8", "contextual:3019c8fb6d1a908128804b32b60c4954d4ebf776de2de1c0d477c4b293f6efa6"]]</translatorcomment>
             <translation>Unbekannte Titel</translation>
         </message>
         <message>
             <source>Previous</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f8a752613ad33003fe987e019ce1d2f5c6ccd511394f7f1c7525ff85e8ddc4ba", "contextual:177e51d2727a8f08a9bf65ca8f80213cb67072047e08640712799886e486d75b"]]</translatorcomment>
+TolkTolk records: [["f8a752613ad33003fe987e019ce1d2f5c6ccd511394f7f1c7525ff85e8ddc4ba", "contextual:3e57056463215f4d8ce533ddf313826d31d455e6a58cc67bfdd053286af990ed"]]</translatorcomment>
             <translation>Vorherige</translation>
         </message>
         <message>
             <source>Pause</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["75a303be13179a94127b73818e9a85b9462a7e472de87f9ac250a12fd05d6bce", "contextual:4886152f6bc16e6f64c9bc4ec2e72075a8902f42fdc3fa151950fb8c1a4d10bd"]]</translatorcomment>
+TolkTolk records: [["75a303be13179a94127b73818e9a85b9462a7e472de87f9ac250a12fd05d6bce", "contextual:27aa7c1f177dded3aa1eb6432e9b38d503c4a3646074a982870523316fa5a3ed"]]</translatorcomment>
             <translation>Pausieren</translation>
         </message>
         <message>
             <source>Play</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fe71cf7b64a0f856ec67df05ee1dbec565f2e2b21f0cd0c9fd9f46edfbbb0de5", "contextual:4886152f6bc16e6f64c9bc4ec2e72075a8902f42fdc3fa151950fb8c1a4d10bd"]]</translatorcomment>
+TolkTolk records: [["fe71cf7b64a0f856ec67df05ee1dbec565f2e2b21f0cd0c9fd9f46edfbbb0de5", "contextual:27aa7c1f177dded3aa1eb6432e9b38d503c4a3646074a982870523316fa5a3ed"]]</translatorcomment>
             <translation>Wiedergeben</translation>
         </message>
         <message>
             <source>Next</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b4a186329e0328563b855f84c20550b3ec259b175745d741ba817c2a0d3df791", "contextual:f8fe81644992e9063aed9088e24623de588820d83c24e622ac839acddf5ddcd2"]]</translatorcomment>
+TolkTolk records: [["b4a186329e0328563b855f84c20550b3ec259b175745d741ba817c2a0d3df791", "contextual:df02d662aad46334d62e529261695500d622f1d18c218f9d6f9cab559af136c3"]]</translatorcomment>
             <translation>Nächster</translation>
         </message>
         <message>
             <source>CPU %1%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cdf902047a2bdb4429c18b635b9ba387b786d65196f8641d7abd39f55847d5b4", "contextual:680013fac33abf5dd813296d99d55ed58f2cca3c7fe210b67fc75a9189ef8cf5"]]</translatorcomment>
+TolkTolk records: [["cdf902047a2bdb4429c18b635b9ba387b786d65196f8641d7abd39f55847d5b4", "contextual:be934a1f3e4c4a567232f720a108644451230f1121fefcb119c52e05d6682080"]]</translatorcomment>
             <translation>CPU %1%</translation>
         </message>
         <message>
             <source>RAM %1%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f2773105d870c0c6c0899c7af9ca53ff0a991829166a995f1c379bcb7c2e179c", "contextual:21d864916bead375a018d9eac3c57db10abad43384c870dcc538e579661a9649"]]</translatorcomment>
+TolkTolk records: [["f2773105d870c0c6c0899c7af9ca53ff0a991829166a995f1c379bcb7c2e179c", "contextual:4f2d50868fd9ae0e8aba55b74d67804d521e596b28c7927c3b4527dad8408032"]]</translatorcomment>
             <translation>RAM %1%</translation>
         </message>
         <message>
             <source>%1  ↓ %2/s  ↑ %3/s</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cbc433ef1e550632acfb7e68491a554e0ffd6f4585b011936059c5f9a9c9b374", "contextual:8a025d9e39ea32a3767f108567eff5d5d94537ba1eead2048986013717a762b8"]]</translatorcomment>
+TolkTolk records: [["cbc433ef1e550632acfb7e68491a554e0ffd6f4585b011936059c5f9a9c9b374", "contextual:05c90a1a31454032519044c46a899ed77bfe95b06d3cfe27e4d53dc02794b882"]]</translatorcomment>
             <translation>%1  ↓ %2/s  ↑ %3/s</translation>
         </message>
         <message>
             <source>Offline</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a1794783aab72d205dc532b1170d1be63ebdce8816b57c21acb451c15dab969a", "contextual:6761dfc3e965e23b2312be6720d43cf0d60175668fb11f49939cf67f865a580a"]]</translatorcomment>
+TolkTolk records: [["a1794783aab72d205dc532b1170d1be63ebdce8816b57c21acb451c15dab969a", "contextual:7ec1fa1e8c729a4d90da07c9b01477fb64c0da5ccdeb01d919093bcc2bf81f55"]]</translatorcomment>
             <translation>Offline</translation>
         </message>
     </context>

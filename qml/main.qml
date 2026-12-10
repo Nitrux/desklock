@@ -185,11 +185,16 @@ Item {
 
             function updateClock() {
                 var now = new Date()
-                var timeFmt = (typeof TimeFormat !== "undefined" && TimeFormat) ? TimeFormat : "hh:mm"
-                clockText = Qt.formatDateTime(now, timeFmt)
+                var locale = Qt.locale()
+                var timeFmt = (typeof TimeFormat !== "undefined") ? TimeFormat : ""
+                clockText = timeFmt
+                    ? now.toLocaleTimeString(locale, timeFmt)
+                    : now.toLocaleTimeString(locale, Locale.ShortFormat)
 
-                var dateFmt = (typeof DateFormat !== "undefined" && DateFormat) ? DateFormat : Qt.DefaultLocaleLongDate
-                var formattedDate = Qt.formatDateTime(now, dateFmt) || ""
+                var dateFmt = (typeof DateFormat !== "undefined") ? DateFormat : ""
+                var formattedDate = dateFmt
+                    ? now.toLocaleDateString(locale, dateFmt)
+                    : now.toLocaleDateString(locale, Locale.LongFormat)
 
                 dateText = LowercaseDate ? formattedDate.toLowerCase() : formattedDate
             }
