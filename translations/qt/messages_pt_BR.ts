@@ -107,7 +107,7 @@ TolkTolk records: [["56cb40edd9da9c5e90ba67f1c557e06ef3ad7b6bd8fa244dbcd04bca6ff
         <message>
             <source>Place your finger on the sensor</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ca70b1f412937ed28c03b7c4198b637e1b1694d5c0d28a5ca860691b592242ab", "contextual:f29a93200f7d33a8d96c5054004a36e13a15616b0a721e45bdc5f20714c3838a"]]</translatorcomment>
+TolkTolk records: [["ca70b1f412937ed28c03b7c4198b637e1b1694d5c0d28a5ca860691b592242ab", "contextual:675c80b379837a3c30d8a12040291ad41611edbcce21c952a8a89a6ad952725e"]]</translatorcomment>
             <translation>Coloque seu dedo no sensor</translation>
         </message>
         <message>
@@ -131,25 +131,25 @@ TolkTolk records: [["2c8e1aed8c44a60bd966d43304e7bca6cd0dd686fb9a926e20a744a615a
         <message>
             <source>Desklock Preview</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a605c3ca01b624dc4a6b91809dc10eb83c67ffb237d216253fa324dfa9da74e1", "contextual:389b437b3c2ce8f033ced4da79dd589d47f6d75da85d1d848b5c45a0df6a2c5f"]]</translatorcomment>
+TolkTolk records: [["a605c3ca01b624dc4a6b91809dc10eb83c67ffb237d216253fa324dfa9da74e1", "contextual:0fe3178b052c8b1fc092b19160cc01ae1d19fed5d19b428e20f7db06044afc20"]]</translatorcomment>
             <translation>Prévia do Desklock</translation>
         </message>
         <message>
             <source>Unlocking</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["050b5fa51533f787b28df81aa0fbeef363fab4ba64ff284e12ebef786e2e90dd", "contextual:6de8d1600332fd7844bb96c5b6f7ffa51ee6c87972705a3ee48777748a094dc4"]]</translatorcomment>
+TolkTolk records: [["050b5fa51533f787b28df81aa0fbeef363fab4ba64ff284e12ebef786e2e90dd", "contextual:859fa73babbfb3bab1abc98151130719a3c85dfe38283e3880f1f05e867a52ff"]]</translatorcomment>
             <translation>Desbloqueando</translation>
         </message>
         <message>
             <source>Verifying Credentials</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["305e808d6d7b7e2c76c8252d762534ee4d4f1f45508e35ca86795953610da151", "contextual:6de8d1600332fd7844bb96c5b6f7ffa51ee6c87972705a3ee48777748a094dc4"]]</translatorcomment>
+TolkTolk records: [["305e808d6d7b7e2c76c8252d762534ee4d4f1f45508e35ca86795953610da151", "contextual:859fa73babbfb3bab1abc98151130719a3c85dfe38283e3880f1f05e867a52ff"]]</translatorcomment>
             <translation>Verificando credenciais</translation>
         </message>
         <message>
             <source>Returning to your session.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c71cfd6f2eaf687a576f03ec023beabc1373a1eeb0bbeee02435ef19399d7d5e", "contextual:880ac571969b4315e9ccea509347d97f358755de5e92293c24085da336b13425"]]</translatorcomment>
+TolkTolk records: [["c71cfd6f2eaf687a576f03ec023beabc1373a1eeb0bbeee02435ef19399d7d5e", "contextual:92fe3eeca4d1a67fde4ab38a37f6ff19e79bc836aef9b8f3ae894d8af16da3d7"]]</translatorcomment>
             <translation>Retornando à sua sessão.</translation>
         </message>
         <message>
@@ -161,7 +161,7 @@ TolkTolk records: [["84f63b231c1c7b3df5db379606c9742b2ba1bf6e9b904933a47fff6f311
         <message>
             <source>Unlock as %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["97fa1f3edc05ff8a0bf735f19d8d044d3cea955c9273be8f9f50cdb31eaec885", "contextual:6f81966936fbc30fa0256618fc3425c452ed62a414021bf36be2c2a6246491c8"]]</translatorcomment>
+TolkTolk records: [["97fa1f3edc05ff8a0bf735f19d8d044d3cea955c9273be8f9f50cdb31eaec885", "contextual:128e4d46b918c867bd97f26bf94ddf84306ba843537be605e96e1bc5e87f70a8"]]</translatorcomment>
             <translation>Desbloqueie como %1</translation>
         </message>
         <message>
@@ -173,115 +173,115 @@ TolkTolk records: [["12617a7a5915ddaaa3ccef6c06542199cec111fb9e5c270d52fabf148ef
         <message>
             <source>Place your finger on the sensor.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["304fe4bb8c448d59527779e36ee0b58bd1bcbe57c553fe7e9b5231d1fb9dcb39", "contextual:992c96c792262e595aa8b1f0f55e72d027ef8d0d9f9cc89edd8f9f275fb34c46"]]</translatorcomment>
+TolkTolk records: [["304fe4bb8c448d59527779e36ee0b58bd1bcbe57c553fe7e9b5231d1fb9dcb39", "contextual:e767483398158356aaaf42283184dd3bb8b03ce8e7f1d058cc9f9e3783c3fb00"]]</translatorcomment>
             <translation>Coloque seu dedo no sensor.</translation>
         </message>
         <message>
             <source>Enter your credentials to continue.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["94ba02734d41d17caddcc542cd80bd88e65a25179d9d0a1df498d0099c76ea9a", "contextual:8a3f8ad7b2545d160f98e28d3e44a7ac6da6f5e8e68d3bb25e0f6c0c94a0f628"]]</translatorcomment>
+TolkTolk records: [["94ba02734d41d17caddcc542cd80bd88e65a25179d9d0a1df498d0099c76ea9a", "contextual:a45b3c99c9ed65c50bc8c761c9f74c1e4121a7f83b2bb6c7a1b59a444c0e6009"]]</translatorcomment>
             <translation>Insira suas credenciais para continuar.</translation>
         </message>
         <message>
             <source>Enter password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a60a8809ecd317c2a392264e279bbb649c645a4f41919d368ce174a3460ffdc1", "contextual:89783168a75047366c4d201b3ff1f90b2f4e14fd77abfe7c5633f0c5651137e8"]]</translatorcomment>
+TolkTolk records: [["a60a8809ecd317c2a392264e279bbb649c645a4f41919d368ce174a3460ffdc1", "contextual:6f3464f985094553cd26e88b2f0f12652f1995652e963a232c37e392ec6b8b27"]]</translatorcomment>
             <translation>Insira a senha</translation>
         </message>
         <message>
             <source>Submit PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ce8fc27b320740f29bb3b20f90608eb5a06c51c76e1fd88a7fb847cefb772478", "contextual:58240a480adf3a2498912e8dd3f2493ca7251e72900751cd5f82a6842d712eed"]]</translatorcomment>
+TolkTolk records: [["ce8fc27b320740f29bb3b20f90608eb5a06c51c76e1fd88a7fb847cefb772478", "contextual:cf4f2058f057ddf75a2a6292adf6b6ba62f5dcc5be7d8c2759ed629beedaf9da"]]</translatorcomment>
             <translation>Enviar PIN</translation>
         </message>
         <message>
             <source>Delete digit</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["10193dc8cf17e7d4960338ae78acfc0e603aa453c9cd2d29bfaf583681090644", "contextual:3c8663fc50bea8fb70d261290662d219c1138de732fe0aa3dff20305c5e7a70e"]]</translatorcomment>
+TolkTolk records: [["10193dc8cf17e7d4960338ae78acfc0e603aa453c9cd2d29bfaf583681090644", "contextual:444abdf66cdff26d3371115b32f7413ed7363882046cacfecccd78fc081e29c8"]]</translatorcomment>
             <translation>Excluir dígito</translation>
         </message>
         <message>
             <source>Authentication Failed (%1)</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ea9d796b53d335ed14a7e1a30d2ab0358c01f36c97c6b918ab83684725e31fdb", "contextual:870149894ee53c4ba5f77dbdab372a4c97d96fcce717f448abd498f7dcb8dc01"]]</translatorcomment>
+TolkTolk records: [["ea9d796b53d335ed14a7e1a30d2ab0358c01f36c97c6b918ab83684725e31fdb", "contextual:f0ea79ad26722455056af1927c24b94079e9d5c986c7c193eef7cda56cab54c0"]]</translatorcomment>
             <translation>Autenticação falhou (%1).</translation>
         </message>
         <message>
             <source>Authentication Failed</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e94f7ad22db35a529b7e586884fb2dcff0b19fddfa897ab11490ebf9e04cdffd", "contextual:6a9fcfe12d4dbe888d47fdbed49858b51512d96519fff706bd1b241b6220f88d"]]</translatorcomment>
+TolkTolk records: [["e94f7ad22db35a529b7e586884fb2dcff0b19fddfa897ab11490ebf9e04cdffd", "contextual:592e4682d1e38c8591d1a205b09bec588fdfa67b97af926eb33875e1ac127be0"]]</translatorcomment>
             <translation>Autenticação falhou</translation>
         </message>
         <message>
             <source>%1. Try again or cancel to return to the lock screen.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["1a1796e60a3aa0dff3f9d6250646e7f7b51654933c5de05f87c7707719bb4e81", "contextual:5ebeb0b8053f4222d0858b79609439b5f80299cc4fc8436435db287eecf13705"]]</translatorcomment>
+TolkTolk records: [["1a1796e60a3aa0dff3f9d6250646e7f7b51654933c5de05f87c7707719bb4e81", "contextual:d6dec7cb747e32fff3b026cd4b1b9770e88e228185f3636c7c30ad7d27dacf5f"]]</translatorcomment>
             <translation>%1. Tente novamente ou cancele para retornar à tela de bloqueio.</translation>
         </message>
         <message>
             <source>Try Again</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b33f0647fddaa4df2eadc6089508ffe79ead55d47cda44a3b96d8f0e223d89c2", "contextual:f205f1d574b30b2a47d32f3623fcb1f5b865e13f16a6d2c99c5292e159bd6a79"]]</translatorcomment>
+TolkTolk records: [["b33f0647fddaa4df2eadc6089508ffe79ead55d47cda44a3b96d8f0e223d89c2", "contextual:5b13ca5ee5f4b26385386d09db3d99c1b2b5edbcf342a3541ec99ed026ea3e71"]]</translatorcomment>
             <translation>Tente novamente</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bb9dbb406dcbd5248babc609bb3d021d384398f83dbdb8d53c9b0e32c2aad915", "contextual:f3ed6aff9da055e1c7010240c3a141eeacf957a18d9517a6cabb3c01fc3848e9"]]</translatorcomment>
+TolkTolk records: [["bb9dbb406dcbd5248babc609bb3d021d384398f83dbdb8d53c9b0e32c2aad915", "contextual:ee5174a9f013d6765a81e1a2b088e3f63ee65920c3072a0ebd3e2cc7d907c201"]]</translatorcomment>
             <translation>Cancelar</translation>
         </message>
         <message>
             <source>Unknown track</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["34c50b2f733832db47a609997f0e821e5cd50836f5267889227e8955c1656dc8", "contextual:60368f29e9f07fbbdef62e2e5ff9c190893b6c086890663e0b7e954b7fbd09d7"]]</translatorcomment>
+TolkTolk records: [["34c50b2f733832db47a609997f0e821e5cd50836f5267889227e8955c1656dc8", "contextual:4363a8c6a06cf0a53d7d1c308a18023f01fdf98726ab53120ec49e504194b928"]]</translatorcomment>
             <translation>Faixa desconhecida</translation>
         </message>
         <message>
             <source>Previous</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e4ce7c09d51e3b8831d3386a7df68f29647d112969b9b31b67c2b56709ba7dc3", "contextual:af4e6ea8a9312a6de1cc2a36417aebbedc1f435268d142fa309d7d7d79535778"]]</translatorcomment>
+TolkTolk records: [["e4ce7c09d51e3b8831d3386a7df68f29647d112969b9b31b67c2b56709ba7dc3", "contextual:7677d1bfc669464665ffb2e04cd8191973d47985482cd9141e17d8de9f93ccba"]]</translatorcomment>
             <translation>Anterior</translation>
         </message>
         <message>
             <source>Pause</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cd25ee5b1db8f5b0aaf73d23695c2ece0eb6e8792cbc4e618013555411e5eafa", "contextual:22e4b53b7e8ebe91c6b2ae69971999e0e9e8c9dfe91e1c05bdf078d0e0f3d6c5"]]</translatorcomment>
+TolkTolk records: [["cd25ee5b1db8f5b0aaf73d23695c2ece0eb6e8792cbc4e618013555411e5eafa", "contextual:2491af357afdf78413ef5d44fb4648e90bc6e8004e077fe372fc972af0e4f9ff"]]</translatorcomment>
             <translation>Pausar</translation>
         </message>
         <message>
             <source>Play</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["13e746eb73b0a3bde7894854c360a6bd3f243822455b9c0ae408a028f6988d3d", "contextual:22e4b53b7e8ebe91c6b2ae69971999e0e9e8c9dfe91e1c05bdf078d0e0f3d6c5"]]</translatorcomment>
+TolkTolk records: [["13e746eb73b0a3bde7894854c360a6bd3f243822455b9c0ae408a028f6988d3d", "contextual:2491af357afdf78413ef5d44fb4648e90bc6e8004e077fe372fc972af0e4f9ff"]]</translatorcomment>
             <translation>Reproduzir</translation>
         </message>
         <message>
             <source>Next</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4a1772b0c06a6a72be800f030b7c2981b94e878bdc67fdff2b2915dfdd59d731", "contextual:0459119b4a7e800c3307df41fa91b17e1b9d56de9bad753aaf77646e7f449134"]]</translatorcomment>
+TolkTolk records: [["4a1772b0c06a6a72be800f030b7c2981b94e878bdc67fdff2b2915dfdd59d731", "contextual:879a91b46e0c835b3071a96214376e60f63e6797b8a748bb792dde53a8f756c6"]]</translatorcomment>
             <translation>Próximo</translation>
         </message>
         <message>
             <source>CPU %1%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cdf902047a2bdb4429c18b635b9ba387b786d65196f8641d7abd39f55847d5b4", "contextual:b7c26a29d085a19508506397d356cd0c6d8305419ab9b622c1e68cf19ac16d50"]]</translatorcomment>
+TolkTolk records: [["cdf902047a2bdb4429c18b635b9ba387b786d65196f8641d7abd39f55847d5b4", "contextual:4bafe827ea43e1c1ebe4be1c09fc51f31c08243ee0bd104a3e9a9dde1bc5eca3"]]</translatorcomment>
             <translation>CPU %1%</translation>
         </message>
         <message>
             <source>RAM %1%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f2773105d870c0c6c0899c7af9ca53ff0a991829166a995f1c379bcb7c2e179c", "contextual:1d836a46f74f8ef51ef2659e6fee6d9df8175d61505f8e9704acd1fecf1ab5ac"]]</translatorcomment>
+TolkTolk records: [["f2773105d870c0c6c0899c7af9ca53ff0a991829166a995f1c379bcb7c2e179c", "contextual:d796281318bf9966ca62935fb796d74ca3ab9d3452c48e3a35655b29153036ba"]]</translatorcomment>
             <translation>RAM %1%</translation>
         </message>
         <message>
             <source>%1  ↓ %2/s  ↑ %3/s</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["cbc433ef1e550632acfb7e68491a554e0ffd6f4585b011936059c5f9a9c9b374", "contextual:a93a580caf7c55ba53f859b5ee8f42e8442e9151c03fd8a57a9ae4b5b5f4a2c4"]]</translatorcomment>
+TolkTolk records: [["cbc433ef1e550632acfb7e68491a554e0ffd6f4585b011936059c5f9a9c9b374", "contextual:8b5c7c81e6af7cdcd1d30ad4790f77465fab9d18c920a283f92160f7a90db1a7"]]</translatorcomment>
             <translation>%1  ↓ %2/s  ↑ %3/s</translation>
         </message>
         <message>
             <source>Offline</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a1794783aab72d205dc532b1170d1be63ebdce8816b57c21acb451c15dab969a", "contextual:aa4cf40e0c8bee5fe8a903e065b2503e5e757f0d519a9eb40ff798129d5a3a7c"]]</translatorcomment>
+TolkTolk records: [["a1794783aab72d205dc532b1170d1be63ebdce8816b57c21acb451c15dab969a", "contextual:585d2bd6ceecbd4822a0994017fb50a7838da66d75218b8115b7995cf2db345e"]]</translatorcomment>
             <translation>Offline</translation>
         </message>
         <message>

@@ -107,133 +107,133 @@ TolkTolk records: [["92e3fdfac4074628afc310ba8931953ca907b7deb607ea02fb1995f9258
         <message>
             <source>Place your finger on the sensor</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["e25abb65020df8692355fe85af52b9bb936185134c7a21babf237a9cc4419fb3", "contextual:0e279fa389f73c86b713ed04841ec0b9964e5ee24d2bbcae69596583e1a35f7d"]]</translatorcomment>
+TolkTolk records: [["e25abb65020df8692355fe85af52b9bb936185134c7a21babf237a9cc4419fb3", "contextual:6dc407aad4ba1dcb92221e7120f25331f5c09b0fdf869eac8bdc1678c5c5a3fb"]]</translatorcomment>
             <translation>将手指放在传感器上</translation>
         </message>
         <message>
             <source>Mock PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["58aa1c516d1899e692151cf46b844749d12a259e9674aa601a9262f708ea6094", "contextual:1741be5ce7c6da7f9abbcd5526d65cd730e46d01e2c864f97fc4fa3ac7c32195"]]</translatorcomment>
+TolkTolk records: [["58aa1c516d1899e692151cf46b844749d12a259e9674aa601a9262f708ea6094", "contextual:ad738c73a79af5dd88d483d7df647a6a04a8565eae214c6f2c3c5f7362c32362"]]</translatorcomment>
             <translation>模拟PIN码</translation>
         </message>
         <message>
             <source>Mock password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7e22edd8e1195ac9ed31d5944913e2762d244673c29e9678cd467ee72b5c3817", "contextual:1741be5ce7c6da7f9abbcd5526d65cd730e46d01e2c864f97fc4fa3ac7c32195"]]</translatorcomment>
+TolkTolk records: [["7e22edd8e1195ac9ed31d5944913e2762d244673c29e9678cd467ee72b5c3817", "contextual:ad738c73a79af5dd88d483d7df647a6a04a8565eae214c6f2c3c5f7362c32362"]]</translatorcomment>
             <translation>模拟密码</translation>
         </message>
         <message>
             <source>Incorrect mock password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2441c1d3aa53f698d2e069e8419c169975e2751aab2bf8fe8485f5fa5563a329", "contextual:9434f2419d21ab5e0d8635dd2728ded02ac99f37983552342f71312c8fce811f"]]</translatorcomment>
+TolkTolk records: [["2441c1d3aa53f698d2e069e8419c169975e2751aab2bf8fe8485f5fa5563a329", "contextual:83f6f0a337f6ffb676ce331fa14cd36f963f0b45738c95aa3d3e8ddd97b533a3"]]</translatorcomment>
             <translation>错误的模拟密码</translation>
         </message>
         <message>
             <source>Desklock Preview</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["40a56c41a5411fef3bf3a594533e1ecb7abdf03655fcf8958da1bb72cbaa3080", "contextual:12ba641f8069763cab10758eb503c91d6d15f5149c7d5d95e989cf0288e8aea5"]]</translatorcomment>
+TolkTolk records: [["40a56c41a5411fef3bf3a594533e1ecb7abdf03655fcf8958da1bb72cbaa3080", "contextual:bd13cb09f68030b0a4bb3e3617c27da498f20862a32e8d3715248f14e156ac2d"]]</translatorcomment>
             <translation>Desklock预览</translation>
         </message>
         <message>
             <source>Unlocking</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["71bcfa04277f33c7d9cf0dd81cac52b2888a434117662d7aa26026267175d1fc", "contextual:25fde052889cd706179eda7bfa02116750c8bec1fadbfa8e902f03f1c04098d0"]]</translatorcomment>
+TolkTolk records: [["71bcfa04277f33c7d9cf0dd81cac52b2888a434117662d7aa26026267175d1fc", "contextual:72ca9ebedccc83b72baf8e792a3c8dd219fb5b3b335f572387f62b974b9b1ef8"]]</translatorcomment>
             <translation>解锁中</translation>
         </message>
         <message>
             <source>Verifying Credentials</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7bab7a7ff531298f2760c7eeccba9375f1990232f9621f33b70c149fad7992ec", "contextual:25fde052889cd706179eda7bfa02116750c8bec1fadbfa8e902f03f1c04098d0"]]</translatorcomment>
+TolkTolk records: [["7bab7a7ff531298f2760c7eeccba9375f1990232f9621f33b70c149fad7992ec", "contextual:72ca9ebedccc83b72baf8e792a3c8dd219fb5b3b335f572387f62b974b9b1ef8"]]</translatorcomment>
             <translation>验证身份信息</translation>
         </message>
         <message>
             <source>Returning to your session.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c661f8afd12f3a53f7363fb797b8469b79385e237b48bd9f8f6112ad7377f5a3", "contextual:4208a6a98ff9b23bd640ee307c781548918c2703704a743435c8b7638a54f649"]]</translatorcomment>
+TolkTolk records: [["c661f8afd12f3a53f7363fb797b8469b79385e237b48bd9f8f6112ad7377f5a3", "contextual:6c8e5d50e22d4eba94d12f0af8225e9311296d0dbd1b6d2f31865af19ad2f1e6"]]</translatorcomment>
             <translation>返回您的会话。</translation>
         </message>
         <message>
             <source>Checking your sign-in details.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a242ce1cc320f661b5a7096ed5c23e5cd60db2bbb3d51dd4748c6eddf2dee868", "contextual:9f5485d4c895acba605c45c7f5ccb89bf27eb595a1f46ca0390040c949ec93a7"]]</translatorcomment>
+TolkTolk records: [["a242ce1cc320f661b5a7096ed5c23e5cd60db2bbb3d51dd4748c6eddf2dee868", "contextual:c1f2a0bf1dc195c8094e115ed2bb0b4f373051bde323a20687f077d4a08313f4"]]</translatorcomment>
             <translation>正在检查您的登录信息。</translation>
         </message>
         <message>
             <source>Unlock as %1</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["eaf8bc9940c7f17fbae4cd5b83ed32972b01760f82e27541680c0925e4800a75", "contextual:57d2d25f229e5be929465722f9f97fd2b11ecb411bc264c9435c891ec8d2357a"]]</translatorcomment>
-            <translation>以%1的身份解锁</translation>
+TolkTolk records: [["31404297720febef7dc7f7c5df4df11e0051042e0cb3f1dd7b406a91e22ef54f", "contextual:e6dd576d3e9712bfc97c4d63f4bfbde4f2705f87170d7140864fba2971badd2b"]]</translatorcomment>
+            <translation>以%1身份解锁</translation>
         </message>
         <message>
             <source>Fingerprint did not match.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["13554993557dbbd46d24849fe983fa6f0ef7df036162c206fa169fc6dcbcad59", "contextual:99ba8b5c3f4dff05a7c29624093d4220a6fbf8a7646f49a6d61a1ac025daab6b"]]</translatorcomment>
+TolkTolk records: [["13554993557dbbd46d24849fe983fa6f0ef7df036162c206fa169fc6dcbcad59", "contextual:1b24690183e1aadaa9547aa07f112c7f34cfb9efaa0f40d0f53dd38997a15c19"]]</translatorcomment>
             <translation>指纹匹配失败。</translation>
         </message>
         <message>
             <source>Place your finger on the sensor.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["140dc33c13b132e4c2b0239474162a34288154b91198d67e047847b679619a38", "contextual:2d3b6cbc2db45537056f8c68c331e7ffa020837b11cb2bbb1c6953050b77e603"]]</translatorcomment>
+TolkTolk records: [["140dc33c13b132e4c2b0239474162a34288154b91198d67e047847b679619a38", "contextual:f1b94adad3a2d4d0d5a9b7e10035e44b4a3f0f5e4985861e8925dd1790fee47d"]]</translatorcomment>
             <translation>将手指放在传感器上。</translation>
         </message>
         <message>
             <source>Enter your credentials to continue.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9f8b9bb7c9d21daf93200f96fb4a7e015624ff8d3056519463fefdffa0628a8a", "contextual:affbfaaf5e5813fdd09a83e8642e18d352c4d49517ab751f8dc71e98f85a3c36"]]</translatorcomment>
+TolkTolk records: [["9f8b9bb7c9d21daf93200f96fb4a7e015624ff8d3056519463fefdffa0628a8a", "contextual:4072a23414e503a2276b771974f51461db12d22d876d107f40edf92d98688b38"]]</translatorcomment>
             <translation>请输入您的凭据以继续。</translation>
         </message>
         <message>
             <source>Enter password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["7673702e6ff6214482b03571eff30ec645228134c453b9c9b41e2739d6bac8a0", "contextual:83e7ce4b54022ef15eb9cf54e1ac228fbc8be65c7e64c9e42ad45f4e80df0e41"]]</translatorcomment>
+TolkTolk records: [["7673702e6ff6214482b03571eff30ec645228134c453b9c9b41e2739d6bac8a0", "contextual:69090f1670e02b3a02bf0bc512372c307ab7ed335a0dcb8b316045f809f60126"]]</translatorcomment>
             <translation>输入密码</translation>
         </message>
         <message>
             <source>Submit PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["bc858000cdacd88c85e5e1a6d334ebe879db797e0291016352734ebdd8b49041", "contextual:9f06dfd4f99cd0f048f77df35aebf765066d544ece150af78bee5451dc0886fb"]]</translatorcomment>
+TolkTolk records: [["bc858000cdacd88c85e5e1a6d334ebe879db797e0291016352734ebdd8b49041", "contextual:b6b678b2fcb9a21192d25c62b3d87db1366e55be555dcf8019ffc2de425224fb"]]</translatorcomment>
             <translation>提交PIN码</translation>
         </message>
         <message>
             <source>Delete digit</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["6d156f2b0f974109050d399d5e0529677983af3f5c430be529a06d700078b8ba", "contextual:afdcd45f21775da3838e039f919c9a3349f5b667cd7ac14463aba44b0c0d4aab"]]</translatorcomment>
+TolkTolk records: [["6d156f2b0f974109050d399d5e0529677983af3f5c430be529a06d700078b8ba", "contextual:5a07d6b38bb62fb470b7b28a31eeca710a4693427eb0d358f39dd21bdad09910"]]</translatorcomment>
             <translation>删除数字</translation>
         </message>
         <message>
             <source>Authentication Failed (%1)</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c95fdac3b7ca7115f9e137c51e8d7863732b564fb77283c96ee32b19963924f7", "contextual:62148cae12dd281e0fecc918fc72b49c609abd593bac000ab0ae71ae6b0babf9"]]</translatorcomment>
+TolkTolk records: [["c95fdac3b7ca7115f9e137c51e8d7863732b564fb77283c96ee32b19963924f7", "contextual:7201bbee8d8de4427c738b4e2bc8abdec718354f77e09f49e9cbaac171c471f2"]]</translatorcomment>
             <translation>认证失败（%1）</translation>
         </message>
         <message>
             <source>Authentication Failed</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ef094f0fd28ee46c017037f8e6d364a62ea152ac40a2c90063369834189c23e1", "contextual:15a184e9427ae88a298fdb480cf73c2d60f916c36ccfb63c8b9d75c83516f7fc"]]</translatorcomment>
+TolkTolk records: [["ef094f0fd28ee46c017037f8e6d364a62ea152ac40a2c90063369834189c23e1", "contextual:da14d2306f4e1ed3e0db4eb57100a7f392d64edc7a102f2f271725aee531fe6f"]]</translatorcomment>
             <translation>认证失败</translation>
         </message>
         <message>
             <source>%1. Try again or cancel to return to the lock screen.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["9d47f42ba1514f418aba0eac76218924d933788be91a88a0871923e45555a3e3", "contextual:ab58f99e4dcd105269f447cb900dbb4f2a7078f0dd61babee5ba2ffc4c772bdb"]]</translatorcomment>
-            <translation>%1. 请再试一次或取消以返回锁屏界面。</translation>
+TolkTolk records: [["6163d893dc7c8c4ec1f44d2639157cd767afc40f3b34b2e022c39c6ed208ed7d", "contextual:40ae37a827261212f992357e409c67631cb1ca5c3db3826c23d043157b57110c"]]</translatorcomment>
+            <translation>%1. 请再试一次或取消操作，以返回到锁屏界面。</translation>
         </message>
         <message>
             <source>Try Again</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b8784c8dd5636ff231b121892144e4a3977d5b874f21934c53f850cde7bac0ea", "contextual:34c6f5eb95f2abce7883fb4d83be27a9bfa40c3e0a4138e87db9dd58f2820047"]]</translatorcomment>
+TolkTolk records: [["b8784c8dd5636ff231b121892144e4a3977d5b874f21934c53f850cde7bac0ea", "contextual:5d64b597c46d95db8d4c13132da53d2d1d1a5e62ee65e8dea2d07b808655eb76"]]</translatorcomment>
             <translation>重试</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c", "contextual:c0eb6d292236c0247807ad80f03fc9785331680088e5f93c7edff08825677e38"]]</translatorcomment>
+TolkTolk records: [["2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c", "contextual:9d6ed175578647c01dbd0aa0167c8cc05bbfc477adcb47d8039ebfc56d845311"]]</translatorcomment>
             <translation>取消</translation>
         </message>
         <message>
             <source>Unknown track</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["06d64a078fcde6ea37854377b1a7ecfeb3910980771a46cc0dad2e47d9f7c370", "contextual:491f900458fa20afb6f5b54db616bf85ecdbc4d2abfffcd85247c65651d46dea"]]</translatorcomment>
+TolkTolk records: [["06d64a078fcde6ea37854377b1a7ecfeb3910980771a46cc0dad2e47d9f7c370", "contextual:430b5d84070f589e30b3bb525b4ff694997ac19aa2a37c0b033882771c98e12a"]]</translatorcomment>
             <translation>未知曲目</translation>
         </message>
         <message>
@@ -245,13 +245,13 @@ TolkTolk records: [["c9b9ae7a61444ab7e3b9c2b7e9357bcfe6c7956074de87a9f0dd6fcabcc
         <message>
             <source>Pause</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8d12fc0d4eb26021d93db693a076e474b8fc6e01f8808666744816c8ba72b746", "contextual:01cbc5404f71317d912c7fc4289030d1f5180da944df03f1e1837f211e2c247b"]]</translatorcomment>
+TolkTolk records: [["8d12fc0d4eb26021d93db693a076e474b8fc6e01f8808666744816c8ba72b746", "contextual:16aef2012c494c879ae81f3f75ef49772074e67098d52e25205fb0911e727cb2"]]</translatorcomment>
             <translation>暂停</translation>
         </message>
         <message>
             <source>Play</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c3396195e91ccdd8468b38f08c58e5a7f13220f16ed29e668ffd4f58ef04f443", "contextual:01cbc5404f71317d912c7fc4289030d1f5180da944df03f1e1837f211e2c247b"]]</translatorcomment>
+TolkTolk records: [["c3396195e91ccdd8468b38f08c58e5a7f13220f16ed29e668ffd4f58ef04f443", "contextual:16aef2012c494c879ae81f3f75ef49772074e67098d52e25205fb0911e727cb2"]]</translatorcomment>
             <translation>播放</translation>
         </message>
         <message>
@@ -263,25 +263,25 @@ TolkTolk records: [["a898d7c3d78cb1c00d558551fc40cd6f98a86382e7814082f2305f625e7
         <message>
             <source>CPU %1%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["3696347d444ac0e1d467120b0ad396905cbe90e683b8809f4b000ffa66bb031b", "contextual:5b5647d87fd47cc8efa73ef8e813213ca6474b882c17381fbd14c7e636e48a70"]]</translatorcomment>
+TolkTolk records: [["3696347d444ac0e1d467120b0ad396905cbe90e683b8809f4b000ffa66bb031b", "contextual:c0abe890f019ee1d85ddebbaec278a00ed9937863abcaace7577d70762f78741"]]</translatorcomment>
             <translation>CPU使用率：%1%</translation>
         </message>
         <message>
             <source>RAM %1%</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0b6a0b58366ca045f2827f52a3eaa78ce3fe1db36ca76698c3107d4b6c9e305d", "contextual:e33a0fcf1f863cfae9bdbcd2e023b488753f7d0d187bee70ff86003f6f08c072"]]</translatorcomment>
+TolkTolk records: [["0b6a0b58366ca045f2827f52a3eaa78ce3fe1db36ca76698c3107d4b6c9e305d", "contextual:7f8c7f7af5134b001bf1377dfa0d6366ebf24073c053cb019479536cf2159c1a"]]</translatorcomment>
             <translation>内存使用率：%1%</translation>
         </message>
         <message>
             <source>%1  ↓ %2/s  ↑ %3/s</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b2274844a60f07088c11fbb63629e374c7664701de9b9af9153b19b9789e25cb", "contextual:f37968d7154743c02ac67d335472a4ea6dabae80208170a43739700ad48365ef"]]</translatorcomment>
+TolkTolk records: [["b2274844a60f07088c11fbb63629e374c7664701de9b9af9153b19b9789e25cb", "contextual:57c407b2b894ff2017f0000443a3b53025f424658038beba0874a74383be91e2"]]</translatorcomment>
             <translation>%1  ↓ %2/秒  ↑ %3/秒</translation>
         </message>
         <message>
             <source>Offline</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["be1b4f3c6c1cda1e6f4989ef1258bab7ceb0361f2fafc0ba9620e3ace8ff8360", "contextual:514db3c2c4ed75b3d9b22d051e3339198e303d25ab0d73e7261d26f24d9790ef"]]</translatorcomment>
+TolkTolk records: [["be1b4f3c6c1cda1e6f4989ef1258bab7ceb0361f2fafc0ba9620e3ace8ff8360", "contextual:1bbe16744579b8fd661d19043665fbb271cf3bca271a2c2ae34c100718b0f14b"]]</translatorcomment>
             <translation>离线</translation>
         </message>
         <message>
