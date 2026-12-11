@@ -284,5 +284,25 @@ TolkTolk records: [["cbc433ef1e550632acfb7e68491a554e0ffd6f4585b011936059c5f9a9c
 TolkTolk records: [["39b8891bb9ed60b0aa5c9e2b1078dd2f0134ebb4a1b243574dd46ffa3b14d926", "contextual:e38190435010e1386cf591b4cb2588f3dc15e786ebf9055404c8bdf2fba48d71"]]</translatorcomment>
             <translation>Sin conexión</translation>
         </message>
+        <message>
+            <source>Try scanning your finger again.</source>
+            <translation>Vuelve a escanear tu dedo.</translation>
+        </message>
+        <message>
+            <source>Center your finger on the sensor and try again.</source>
+            <translation>Centra el dedo en el sensor e inténtalo de nuevo.</translation>
+        </message>
+        <message>
+            <source>Lift your finger, then place it on the sensor again.</source>
+            <translation>Levanta el dedo y vuelve a colocarlo en el sensor.</translation>
+        </message>
+        <message>
+            <source>Fingerprint verification timed out.</source>
+            <translation>Se agotó el tiempo de verificación de la huella.</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader encountered an error.</source>
+            <translation>Se produjo un error en el lector de huellas.</translation>
+        </message>
     </context>
 </TS>

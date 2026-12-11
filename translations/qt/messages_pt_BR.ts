@@ -284,5 +284,25 @@ TolkTolk records: [["cbc433ef1e550632acfb7e68491a554e0ffd6f4585b011936059c5f9a9c
 TolkTolk records: [["a1794783aab72d205dc532b1170d1be63ebdce8816b57c21acb451c15dab969a", "contextual:aa4cf40e0c8bee5fe8a903e065b2503e5e757f0d519a9eb40ff798129d5a3a7c"]]</translatorcomment>
             <translation>Offline</translation>
         </message>
+        <message>
+            <source>Try scanning your finger again.</source>
+            <translation>Tente digitalizar seu dedo novamente.</translation>
+        </message>
+        <message>
+            <source>Center your finger on the sensor and try again.</source>
+            <translation>Centralize o dedo no sensor e tente novamente.</translation>
+        </message>
+        <message>
+            <source>Lift your finger, then place it on the sensor again.</source>
+            <translation>Levante o dedo e coloque-o novamente no sensor.</translation>
+        </message>
+        <message>
+            <source>Fingerprint verification timed out.</source>
+            <translation>O tempo de verificação da impressão digital esgotou.</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader encountered an error.</source>
+            <translation>Ocorreu um erro no leitor de impressões digitais.</translation>
+        </message>
     </context>
 </TS>

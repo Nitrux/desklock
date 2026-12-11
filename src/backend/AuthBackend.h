@@ -4,6 +4,7 @@
 #pragma once
 
 #include <QObject>
+#include "FingerprintMessages.h"
 #include <QString>
 
 #include <QByteArray>
@@ -15,6 +16,7 @@
 class AuthBackend : public QObject
 {
     Q_OBJECT
+    Q_PROPERTY(QString fingerprintState READ fingerprintState NOTIFY promptChanged)
     Q_PROPERTY(bool verifying READ verifying NOTIFY promptChanged)
     Q_PROPERTY(bool processing READ processing NOTIFY processingChanged)
     Q_PROPERTY(QString error READ error NOTIFY errorChanged)
@@ -26,6 +28,8 @@ class AuthBackend : public QObject
 public:
     explicit AuthBackend(const QString &username, QObject *parent = nullptr);
     ~AuthBackend() override;
+
+    QString fingerprintState() const { return needsInput() ? QString() : FingerprintMessages::classify(m_prompt); }
 
     bool verifying() const { return m_verifying; }
     bool processing() const { return m_processing.load(); }

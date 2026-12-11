@@ -70,6 +70,8 @@ add_executable(desklock
     src/main.cpp
     src/backend/AuthBackend.cpp
     src/backend/AuthBackend.h
+    src/backend/FingerprintMessages.cpp
+    src/backend/FingerprintMessages.h
     src/backend/CurrentUser.cpp
     src/backend/CurrentUser.h
     src/backend/MprisController.cpp

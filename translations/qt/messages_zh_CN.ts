@@ -284,5 +284,25 @@ TolkTolk records: [["b2274844a60f07088c11fbb63629e374c7664701de9b9af9153b19b9789
 TolkTolk records: [["be1b4f3c6c1cda1e6f4989ef1258bab7ceb0361f2fafc0ba9620e3ace8ff8360", "contextual:514db3c2c4ed75b3d9b22d051e3339198e303d25ab0d73e7261d26f24d9790ef"]]</translatorcomment>
             <translation>离线</translation>
         </message>
+        <message>
+            <source>Try scanning your finger again.</source>
+            <translation>请重新扫描手指。</translation>
+        </message>
+        <message>
+            <source>Center your finger on the sensor and try again.</source>
+            <translation>请将手指置于传感器中央后重试。</translation>
+        </message>
+        <message>
+            <source>Lift your finger, then place it on the sensor again.</source>
+            <translation>请抬起手指，然后重新放在传感器上。</translation>
+        </message>
+        <message>
+            <source>Fingerprint verification timed out.</source>
+            <translation>指纹验证超时。</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader encountered an error.</source>
+            <translation>指纹读取器发生错误。</translation>
+        </message>
     </context>
 </TS>

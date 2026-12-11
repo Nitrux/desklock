@@ -284,5 +284,25 @@ TolkTolk records: [["cbc433ef1e550632acfb7e68491a554e0ffd6f4585b011936059c5f9a9c
 TolkTolk records: [["a1794783aab72d205dc532b1170d1be63ebdce8816b57c21acb451c15dab969a", "contextual:7ec1fa1e8c729a4d90da07c9b01477fb64c0da5ccdeb01d919093bcc2bf81f55"]]</translatorcomment>
             <translation>Offline</translation>
         </message>
+        <message>
+            <source>Try scanning your finger again.</source>
+            <translation>Scannen Sie Ihren Finger erneut.</translation>
+        </message>
+        <message>
+            <source>Center your finger on the sensor and try again.</source>
+            <translation>Legen Sie Ihren Finger mittig auf den Sensor und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>Lift your finger, then place it on the sensor again.</source>
+            <translation>Heben Sie Ihren Finger an und legen Sie ihn erneut auf den Sensor.</translation>
+        </message>
+        <message>
+            <source>Fingerprint verification timed out.</source>
+            <translation>Zeitüberschreitung bei der Fingerabdruckprüfung.</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader encountered an error.</source>
+            <translation>Beim Fingerabdruckleser ist ein Fehler aufgetreten.</translation>
+        </message>
     </context>
 </TS>
