@@ -362,6 +362,10 @@ Item {
                 }
 
                 ColumnLayout {
+                id: clockColumn
+                readonly property bool hideClock: authenticationView.compactEntry
+                    || (authenticationView.enteringCredentials
+                        && y + timeLabel.Layout.preferredHeight + spacing + dateLabel.Layout.preferredHeight >= authenticationView.y)
                 anchors.top: parent.top
                 anchors.horizontalCenter: parent.horizontalCenter
                 anchors.topMargin: Math.max(48, parent.height * 0.08)
@@ -369,6 +373,8 @@ Item {
                 spacing: 12
 
                 Maui.IconLabel {
+                    id: timeLabel
+                    visible: !clockColumn.hideClock
                     Layout.fillWidth: true
                     Layout.preferredHeight: font.pointSize * 4 / 3 * 1.05
                     Layout.alignment: Qt.AlignHCenter
@@ -382,6 +388,8 @@ Item {
                 }
 
                 Maui.IconLabel {
+                    id: dateLabel
+                    visible: !clockColumn.hideClock
                     Layout.fillWidth: true
                     Layout.preferredHeight: font.pointSize * 4 / 3 * 1.3
                     Layout.alignment: Qt.AlignHCenter
@@ -494,7 +502,7 @@ Item {
                         corners.topRightRadius: width / 2
                         corners.bottomLeftRadius: width / 2
                         corners.bottomRightRadius: width / 2
-                        opacity: avatarMouse.containsMouse ? 1 : 0
+                        opacity: (avatarImage.activeFocus || avatarMouse.containsMouse) ? 1 : 0
 
                         Behavior on opacity {
                             NumberAnimation {
@@ -529,6 +537,8 @@ Item {
 
             ColumnLayout {
                 id: authenticationView
+                readonly property bool enteringCredentials: pinField.visible || passwordField.visible
+                readonly property bool compactEntry: enteringCredentials && width >= parent.width - Maui.Style.space.big * 2
                 anchors.centerIn: parent
                 width: Math.min(400,
                     parent.width - Maui.Style.space.big * 2)
@@ -600,6 +610,11 @@ Item {
 
                     Keys.onEscapePressed: function(event) {
                         lockWindow.cancelAuthentication()
+                        event.accepted = true
+                    }
+
+                    Keys.onDownPressed: function(event) {
+                        cancelButton.forceActiveFocus()
                         event.accepted = true
                     }
 
@@ -706,6 +721,7 @@ Item {
                         id: unlockButton
                         Layout.preferredWidth: Math.max(implicitWidth, cancelButton.implicitWidth)
                         visible: !auth.processing && auth.error.length > 0
+                        onVisibleChanged: if (visible) forceActiveFocus()
                         text: qsTr("Try Again")
                         onClicked: auth.start()
                     }
@@ -715,6 +731,7 @@ Item {
                         Layout.preferredWidth: unlockButton.visible ? Math.max(implicitWidth, unlockButton.implicitWidth) : implicitWidth
                         activeFocusOnTab: true
                         text: qsTr("Cancel")
+                        KeyNavigation.up: passwordField
                         KeyNavigation.tab: passwordField
                         KeyNavigation.backtab: passwordField
                         Keys.onEscapePressed: function(event) {
@@ -736,7 +753,8 @@ Item {
                 width: Math.min(440,
                     parent.width - Maui.Style.space.big * 2)
                 height: 72
-                visible: ShowMediaControls && Mpris.available
+                visible: ShowMediaControls && Mpris.available && !authenticationView.compactEntry
+                    && !(authenticationView.enteringCredentials && y <= authenticationView.y + authenticationView.height)
                 color: Qt.rgba(0, 0, 0, 0.55)
                 padding: 8
                 spacing: 0
@@ -852,15 +870,24 @@ Item {
                 }
             }
 
-            RowLayout {
+            GridLayout {
                 id: resourceRow
                 anchors.horizontalCenter: parent.horizontalCenter
                 anchors.bottom: parent.bottom
                 anchors.bottomMargin: 28
-                spacing: Maui.Style.space.small
+                readonly property real availableWidth: parent.width - Maui.Style.space.big * 2
+                readonly property real singleRowWidth: resourceRepeater.count === 3
+                    ? resourceRepeater.itemAt(0).implicitWidth + resourceRepeater.itemAt(1).implicitWidth
+                      + resourceRepeater.itemAt(2).implicitWidth + columnSpacing * 2 : 0
+                readonly property bool wrapNetwork: singleRowWidth > availableWidth
+                columns: wrapNetwork ? 2 : 3
+                columnSpacing: Maui.Style.space.small
+                rowSpacing: columnSpacing
+                width: Math.min(availableWidth, implicitWidth)
                 visible: ShowSystemMonitor
 
                 Repeater {
+                    id: resourceRepeater
                     model: [
                         { icon: "cpu", glyph: "\uf2db", text: qsTr("CPU %1%").arg(SystemMonitor.cpuUsage.toFixed(0)) },
                         { icon: "memory", glyph: "\uefc5", text: qsTr("RAM %1%").arg(SystemMonitor.memoryUsage.toFixed(0)) },
@@ -871,6 +898,11 @@ Item {
 
                     delegate: Maui.Chip {
                         required property var modelData
+                        required property int index
+                        Layout.columnSpan: index === 2 && resourceRow.wrapNetwork ? 2 : 1
+                        Layout.alignment: Qt.AlignHCenter
+                        Layout.maximumWidth: index === 2 ? resourceRow.availableWidth
+                            : (resourceRow.availableWidth - resourceRow.columnSpacing) / 2
                         enabled: false
                         hoverEnabled: false
                         color: Qt.rgba(0, 0, 0, 0.3)
@@ -898,6 +930,7 @@ Item {
                             }
                             Maui.IconLabel {
                                 display: ToolButton.TextOnly
+                                Layout.fillWidth: true
                                 text: modelData.text
                                 font.weight: Font.Medium
                             }
