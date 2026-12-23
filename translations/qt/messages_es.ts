@@ -171,10 +171,14 @@ TolkTolk records: [["ffd7d64cf20ecfe1520014aff16bf81e354097ffcdc9bd061e713abbb44
             <translation>La huella dactilar no coincide.</translation>
         </message>
         <message>
-            <source>Place your finger on the sensor.</source>
+            <source>Place your finger on the sensor:</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["e09e25630ba97b2f483ab02b6494b4e32514148eca930ed96c56119388a867e7", "contextual:e102bf2cb3c225169c023fd7aa4dcaf3ccac9738d2fabd207657ecbec638580c"]]</translatorcomment>
-            <translation>Coloque su dedo sobre el sensor.</translation>
+            <translation>Coloque su dedo sobre el sensor:</translation>
+        </message>
+        <message>
+            <source>Follow the authentication instructions</source>
+            <translation>Siga las instrucciones de autenticación.</translation>
         </message>
         <message>
             <source>Enter your credentials to continue.</source>

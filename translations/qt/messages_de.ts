@@ -171,10 +171,14 @@ TolkTolk records: [["6e31b86396b566dc9a3178816be09b253de6d226cbd128a65b907e2b7ec
             <translation>Der Fingerabdruck stimmt nicht überein.</translation>
         </message>
         <message>
-            <source>Place your finger on the sensor.</source>
+            <source>Place your finger on the sensor:</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["f697fe97e3864eea475d93995807d5be120854ca4a8e627e2e091ef5200bad8b", "contextual:39156df10ff8417f078ea3f12f4e6cae94f8fad106d36bc8ed8a4c1b38dc47eb"]]</translatorcomment>
-            <translation>Legen Sie Ihren Finger auf den Sensor.</translation>
+            <translation>Legen Sie Ihren Finger auf den Sensor:</translation>
+        </message>
+        <message>
+            <source>Follow the authentication instructions</source>
+            <translation>Befolgen Sie die Anweisungen zur Authentifizierung.</translation>
         </message>
         <message>
             <source>Enter your credentials to continue.</source>

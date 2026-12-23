@@ -574,9 +574,10 @@ Item {
                         : fingerprintState === "remove" ? qsTr("Lift your finger, then place it on the sensor again.")
                         : fingerprintState === "timeout" ? qsTr("Fingerprint verification timed out.")
                         : fingerprintState === "error" ? qsTr("The fingerprint reader encountered an error.")
-                        : scanInstruction ? qsTr("Place your finger on the sensor.")
+                        : scanInstruction ? qsTr("Place your finger on the sensor:")
                         : auth.prompt
-                    text2: auth.needsInput ? qsTr("Enter your credentials to continue.") : ""
+                    text2: auth.needsInput ? qsTr("Enter your credentials to continue.")
+                        : scanInstruction ? qsTr("Follow the authentication instructions") : ""
                 }
 
                 Maui.PasswordField {
@@ -703,6 +704,41 @@ Item {
                             to: 0.35
                             duration: 450
                         }
+                    }
+                }
+
+                Canvas {
+                    Layout.alignment: Qt.AlignHCenter
+                    Layout.preferredWidth: Maui.Style.iconSizes.big * 1.2
+                    Layout.preferredHeight: Maui.Style.iconSizes.big * 1.2
+                    visible: auth.processing && promptHeader.scanInstruction
+                    readonly property color ink: Maui.Theme.textColor
+                    onInkChanged: requestPaint()
+                    onPaint: {
+                        const ctx = getContext("2d")
+                        ctx.reset()
+                        // Normalized ridge coordinates scale with the theme icon size.
+                        ctx.scale(width, height)
+                        ctx.strokeStyle = ink
+                        ctx.lineWidth = 0.045
+                        ctx.lineCap = "round"
+                        ctx.beginPath()
+                        ctx.moveTo(0.14, 0.30)
+                        ctx.bezierCurveTo(0.31, 0.04, 0.68, 0.03, 0.86, 0.30)
+                        ctx.moveTo(0.09, 0.53)
+                        ctx.bezierCurveTo(0.10, 0.14, 0.77, 0.04, 0.89, 0.51)
+                        ctx.moveTo(0.12, 0.73)
+                        ctx.bezierCurveTo(0.24, 0.58, 0.13, 0.36, 0.43, 0.30)
+                        ctx.bezierCurveTo(0.69, 0.24, 0.79, 0.44, 0.81, 0.62)
+                        ctx.moveTo(0.22, 0.82)
+                        ctx.bezierCurveTo(0.40, 0.63, 0.23, 0.45, 0.46, 0.41)
+                        ctx.bezierCurveTo(0.71, 0.36, 0.64, 0.70, 0.84, 0.76)
+                        ctx.moveTo(0.32, 0.89)
+                        ctx.bezierCurveTo(0.52, 0.69, 0.36, 0.54, 0.49, 0.52)
+                        ctx.bezierCurveTo(0.59, 0.51, 0.53, 0.75, 0.74, 0.85)
+                        ctx.moveTo(0.49, 0.64)
+                        ctx.bezierCurveTo(0.49, 0.78, 0.54, 0.87, 0.63, 0.93)
+                        ctx.stroke()
                     }
                 }
 

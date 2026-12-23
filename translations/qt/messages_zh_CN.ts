@@ -171,10 +171,14 @@ TolkTolk records: [["13554993557dbbd46d24849fe983fa6f0ef7df036162c206fa169fc6dcb
             <translation>指纹匹配失败。</translation>
         </message>
         <message>
-            <source>Place your finger on the sensor.</source>
+            <source>Place your finger on the sensor:</source>
             <translatorcomment>Machine translated by TolkTolk.
 TolkTolk records: [["140dc33c13b132e4c2b0239474162a34288154b91198d67e047847b679619a38", "contextual:f1b94adad3a2d4d0d5a9b7e10035e44b4a3f0f5e4985861e8925dd1790fee47d"]]</translatorcomment>
-            <translation>将手指放在传感器上。</translation>
+            <translation>将手指放在传感器上：</translation>
+        </message>
+        <message>
+            <source>Follow the authentication instructions</source>
+            <translation>按照认证指示操作</translation>
         </message>
         <message>
             <source>Enter your credentials to continue.</source>
