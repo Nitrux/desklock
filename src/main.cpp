@@ -165,6 +165,15 @@ int main(int argc, char *argv[])
     SystemMonitor systemMonitor(3000, false);
     MprisController mpris(false);
     SessionLock sessionLock(&authentication);
+    if (!mock) {
+        QObject::connect(&sessionLock, &SessionLock::lockedChanged, &sessionLock, [&sessionLock] {
+            auto signal = QDBusMessage::createSignal(QStringLiteral("/org/nitrux/Desklock"),
+                                                     QStringLiteral("org.nitrux.Desklock"),
+                                                     QStringLiteral("LockedChanged"));
+            signal << sessionLock.locked();
+            QDBusConnection::sessionBus().send(signal);
+        });
+    }
     ScreenRegistry screenRegistry;
 
     QQmlApplicationEngine engine;
