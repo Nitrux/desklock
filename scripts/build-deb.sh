@@ -22,7 +22,8 @@ cd "$BUILD_WORK_DIR"
 
 # -- Configure build.
 
-# MauiKit software MUST be built with CMake and ECM; NEVER use Meson.
+#--  MauiKit software must be built with CMake and ECM; never use Meson.
+
 DEB_HOST_MULTIARCH="$(dpkg-architecture -qDEB_HOST_MULTIARCH)"
 CMAKE_ARGS=(
     -DCMAKE_INSTALL_PREFIX=/usr
